@@ -1,0 +1,6 @@
+{
+  "name": "Cutline",
+  "description": "Personal AI video clipper for automatically turning long-form videos into vertical, captioned short clips with FFmpeg and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
